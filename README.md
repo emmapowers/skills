@@ -14,9 +14,27 @@ Agent skills I use with Claude Code, Codex and T3 Code.
 
 ## Install
 
+As a Claude Code plugin (skills are namespaced, e.g. `/emma:council`):
+
+```sh
+claude plugin marketplace add emmapowers/skills
+claude plugin install emma@emmapowers
+```
+
+As a Codex plugin:
+
+```sh
+codex plugin marketplace add emmapowers/skills
+codex plugin add emma@emmapowers
+```
+
+Or as plain skills for any agent supported by [`skills`](https://github.com/vercel-labs/skills):
+
 ```sh
 npx skills add emmapowers/skills
 ```
+
+Use one of these per agent: the plugin and the plain skills install the same skills twice.
 
 ## Credits
 

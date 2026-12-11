@@ -1,0 +1,12 @@
+{
+  "name": "emmapowers",
+  "description": "Emma's agent skills",
+  "owner": { "name": "Emma Powers", "url": "https://github.com/emmapowers" },
+  "plugins": [
+    {
+      "name": "emma",
+      "source": "./",
+      "description": "Emma's agent skills: coordinate-prs, council, finish-pr, plan-doc and ui-loop"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "emma",
+  "description": "Emma's agent skills: coordinate-prs, council, finish-pr, plan-doc and ui-loop",
+  "author": { "name": "Emma Powers", "url": "https://github.com/emmapowers" },
+  "homepage": "https://github.com/emmapowers/skills",
+  "repository": "https://github.com/emmapowers/skills",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Emma's skills",
+        "shortDescription": "PR finishing and coordination, multi-model council reviews, UI design loops",
+        "developerName": "Emma Powers",
+        "category": "Productivity"
+      }
+    }
+  }
+}
